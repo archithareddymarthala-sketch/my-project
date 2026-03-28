@@ -1,0 +1,46 @@
+.welcome-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #d32f2f, #ff6f00);
+  color:rgb(250, 192, 255);
+  text-align: center;
+  background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+.welcome-content h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.welcome-content p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.welcome-buttons button {
+  margin: 10px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.home-btn {
+  background: white;
+  color: #d32f2f;
+}
+
+.login-btn {
+  background: #000;
+  color: white;
+}
+
+.signup-btn {
+  background: #fff;
+  color: #000;
+}

@@ -1,0 +1,107 @@
+/* ===== FULL PAGE BACKGROUND ===== */
+.support-container {
+  min-height: 100vh;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #1f4037, #99f2c8);
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== SUPPORT CARD ===== */
+.support-card {
+  width: 100%;
+  max-width: 500px;
+  padding: 40px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  color: white;
+
+  animation: fadeIn 1s ease forwards;
+}
+
+/* ===== TITLE ===== */
+.support-card h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+/* ===== INPUT FIELDS ===== */
+.support-card input,
+.support-card textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+
+  font-size: 14px;
+}
+
+/* ===== TEXTAREA ===== */
+.support-card textarea {
+  resize: none;
+  height: 100px;
+}
+
+/* ===== BUTTON ===== */
+.support-card button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+  color: white;
+
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.support-card button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== LINKS (Login / Signup) ===== */
+.support-links {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.support-links a {
+  color: #ffeaa7;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 8px;
+  transition: 0.3s;
+}
+
+.support-links a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
